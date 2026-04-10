@@ -246,6 +246,3 @@ The app uses a **small built-in sample dataset** of 15 patients with these colum
 
 ---
 
-## 👤 Author
-
-Developed as part of the **Community Engagement Project (CEP)** coursework — Public Health Analytics.
